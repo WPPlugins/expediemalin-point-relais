@@ -51,7 +51,7 @@ class EM_PR_API {
 		$data   = json_decode( wp_remote_retrieve_body( $response ), true );
 
 		if ( 401 === $status || 403 === $status ) {
-			return new WP_Error( 'em_bad_key', __( 'Expédie Malin key refused. Copy your store key again from Expédie Malin, E-commerce orders page, “Point relais” button.', 'expediemalin-point-relais' ) );
+			return new WP_Error( 'em_bad_key', __( 'Expédie Malin key refused. Copy your store key again from Expédie Malin, E-commerce orders page, “Extension WordPress” button.', 'expediemalin-point-relais' ) );
 		}
 		if ( 429 === $status ) {
 			return new WP_Error( 'em_rate_limited', __( 'Too many searches in a short time. Please try again in a few minutes.', 'expediemalin-point-relais' ) );

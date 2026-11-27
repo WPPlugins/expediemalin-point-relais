@@ -1,9 +1,9 @@
 <?php
 /**
- * Plugin Name:       Expédie Malin Point Relais
+ * Plugin Name:       Expédie Malin for WooCommerce
  * Plugin URI:        https://expediemalin.fr/guide-point-relais/
- * Description:       Let your customers choose their pickup point at checkout (Mondial Relay, Colissimo, Chronopost, UPS, Colis Privé), at a fixed price or the parcel’s real price. The chosen point arrives ready in Expédie Malin to create the label, and tracking comes back to the order.
- * Version:           1.2.0
+ * Description:       Ship your WooCommerce orders with Expédie Malin: Mondial Relay, Colissimo, Chronopost, UPS, Colis Privé, DHL and FedEx at negotiated rates. Pickup point choice at checkout, real shipping prices, tracking sent to your customers.
+ * Version:           1.3.0
  * Requires at least: 6.2
  * Requires PHP:      7.4
  * Author:            Expédie Malin
@@ -19,7 +19,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'EXPEDIEMALIN_PR_VERSION', '1.2.0' );
+define( 'EXPEDIEMALIN_PR_VERSION', '1.3.0' );
 define( 'EXPEDIEMALIN_PR_FILE', __FILE__ );
 define( 'EXPEDIEMALIN_PR_DIR', plugin_dir_path( __FILE__ ) );
 define( 'EXPEDIEMALIN_PR_URL', plugin_dir_url( __FILE__ ) );
@@ -58,7 +58,7 @@ add_action(
 			add_action(
 				'admin_notices',
 				function () {
-					echo '<div class="notice notice-error"><p>' . esc_html__( 'Expédie Malin Point Relais: WooCommerce must be installed and activated.', 'expediemalin-point-relais' ) . '</p></div>';
+					echo '<div class="notice notice-error"><p>' . esc_html__( 'Expédie Malin for WooCommerce: WooCommerce must be installed and activated.', 'expediemalin-point-relais' ) . '</p></div>';
 				}
 			);
 			return;
@@ -71,11 +71,13 @@ add_action(
 		require_once EXPEDIEMALIN_PR_DIR . 'includes/class-em-selection.php';
 		require_once EXPEDIEMALIN_PR_DIR . 'includes/class-em-checkout.php';
 		require_once EXPEDIEMALIN_PR_DIR . 'includes/class-em-order-display.php';
+		require_once EXPEDIEMALIN_PR_DIR . 'includes/class-em-rest-settings.php';
 
 		EM_PR_Settings::init();
 		EM_PR_Selection::init();
 		EM_PR_Checkout::init();
 		EM_PR_Order_Display::init();
+		EM_PR_REST_Settings::init();
 
 		add_action( 'woocommerce_shipping_init', array( 'EM_PR_Networks', 'load_shipping_methods' ) );
 		add_filter( 'woocommerce_shipping_methods', array( 'EM_PR_Networks', 'register_shipping_methods' ) );

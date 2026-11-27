@@ -1,54 +1,52 @@
-=== Expédie Malin Point Relais ===
+=== Expédie Malin for WooCommerce ===
 Contributors: expediemalin
-Tags: pickup point, relay point, shipping, mondial relay, colissimo
+Tags: shipping, shipping labels, pickup point, mondial relay, colissimo
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.2.0
+Stable tag: 1.3.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Customers choose their pickup point at checkout: Mondial Relay, Colissimo, Chronopost, UPS, Colis Privé. Orders arrive ready in Expédie Malin.
+Ship your WooCommerce orders from France with Mondial Relay, Colissimo, Chronopost, UPS and more. Pickup points at checkout, real prices, tracking.
 
 == Description ==
 
-Expédie Malin Point Relais adds pickup point delivery to your WooCommerce checkout. Your customer picks a point on a list and a map, and the order arrives in [Expédie Malin](https://expediemalin.fr) with the point already selected: you only print the label.
+Expédie Malin for WooCommerce connects your store to [Expédie Malin](https://expediemalin.fr), a French multi-carrier shipping service for online shops. Your orders arrive in Expédie Malin, where you create the labels at negotiated rates, without a carrier contract or subscription. Your customers choose their pickup point at checkout, and get their tracking once the parcel is on its way.
 
-This plugin requires an Expédie Malin account (French multi-carrier shipping service) with your WooCommerce store connected. The key that links the plugin to your account is created in Expédie Malin.
+= Connect your store in one click =
 
-= Networks =
+Click “Connect my store to Expédie Malin” in WooCommerce > Settings > Expédie Malin, sign in or create your account, and approve the access in WooCommerce. That is all:
 
-* Mondial Relay
-* Colissimo pickup points
-* Chronopost Chrono Relais and Shop2Shop
-* UPS Access Point
-* Colis Privé
+* your orders arrive in Expédie Malin, ready to ship;
+* the pickup points are set up for your checkout (key, networks, shipping methods with the real price).
 
-Each network you enable becomes a WooCommerce shipping method, added to your shipping zones like any other method.
+= Ship with several carriers =
 
-= For your customers =
+Mondial Relay, Colissimo, Chronopost, UPS, Colis Privé, DHL Express and FedEx, to France and abroad, compared side by side in Expédie Malin. When a label is created, the order is marked “Completed” in WooCommerce.
 
-* A “Choose a pickup point” button under the shipping method opens a list and an OpenStreetMap map of the nearest points, with distance and opening hours.
-* Choosing a point is required to place the order, and the point must be in the delivery country.
+= Pickup points at checkout =
+
+* Mondial Relay, Colissimo, Chronopost Chrono Relais and Shop2Shop, UPS Access Point and Colis Privé: each network you enable becomes a WooCommerce shipping method.
+* A “Choose a pickup point” button opens a list and an OpenStreetMap map of the nearest points, with distance and opening hours. Choosing a point is required to place the order.
 * Logged-in customers find their last pickup point already selected.
-* The chosen point is shown on the thank you page, in the order emails and in My Account.
-* Once the label is created, the tracking number and link appear in the “order completed” email and in My Account.
+* Works with both the classic checkout and the block-based checkout.
+* The chosen point arrives in Expédie Malin with the order: carrier, service and point are already selected for the label.
 
-Works with both the classic checkout and the block-based checkout.
+= Real shipping prices =
 
-= For you =
+For each method, choose a fixed price or the Expédie Malin real price based on the cart weight, with an adjustment in euros or as a percentage. Free shipping from a cart amount, packaging weight, and networks hidden when the parcel is too heavy.
 
-* For each method, choose a fixed price or the Expédie Malin real price based on the cart weight, with an adjustment in euros or as a percentage. If a product weight is missing, the fixed price applies.
-* Free shipping from a cart amount.
-* A network is hidden when the parcel exceeds its maximum weight. A packaging weight can be added.
-* The order page shows the chosen point and a “Ship with Expédie Malin” button that opens the order directly in Expédie Malin.
+= Tracking for your customers =
+
+Once the label is created, the tracking number and link appear in the “order completed” email and in My Account. On the order page, a “Ship with Expédie Malin” button opens the order directly in Expédie Malin.
 
 == Installation ==
 
 1. Install and activate the plugin (WooCommerce must be active).
-2. In Expédie Malin, E-commerce orders page, click “Point relais” on your WooCommerce store, then create and copy the key.
-3. In WordPress, WooCommerce > Settings > Expédie Malin tab: paste the key, choose your networks and save. The “Key verified” message confirms everything works.
-4. In WooCommerce > Settings > Shipping, add the pickup point methods to your zones and set their price.
+2. In WooCommerce > Settings > Expédie Malin, click “Connect my store to Expédie Malin”.
+3. Sign in to Expédie Malin or create your account, then click “Approve” in WooCommerce.
+4. Check the pickup point methods in WooCommerce > Settings > Shipping and adjust their price if you wish.
 
 A step-by-step guide with screenshots (in French) is available at https://expediemalin.fr/guide-point-relais/
 
@@ -56,11 +54,11 @@ A step-by-step guide with screenshots (in French) is available at https://expedi
 
 = Do I need an Expédie Malin account? =
 
-Yes. The plugin searches pickup points and calculates real prices through your Expédie Malin account, and orders are shipped from Expédie Malin.
+Yes. You create it for free when you connect your store. You pay for your labels only, with no subscription.
 
 = Which countries are supported? =
 
-Shipping from France. Pickup points are available in France and, depending on the network, in several European countries.
+Shipping from France, to France and abroad depending on the carrier. Pickup points are available in France and, depending on the network, in several European countries.
 
 = Is my key visible to my customers? =
 
@@ -75,20 +73,19 @@ With the real price, the fixed price of the method applies. The pickup point sea
 1. Pickup point choice at checkout: list and map.
 2. The chosen point under the shipping method.
 3. Price settings of a pickup point method: fixed or real price.
-4. Plugin settings: key and networks.
+4. Plugin settings: connection and pickup points.
 5. Order page: chosen point, tracking and “Ship with Expédie Malin” button.
 
 == External services ==
 
-This plugin connects to the following services. Nothing is sent before the store owner enters an Expédie Malin key.
+This plugin connects your store to the Expédie Malin service. Nothing is sent to Expédie Malin before the store owner connects the store.
 
-= Expédie Malin API (api.expediemalin.fr) =
+= Expédie Malin (app.expediemalin.fr, api.expediemalin.fr) =
 
-Used to search pickup points and to calculate the real shipping price.
-
-* Sent when a customer searches for pickup points at checkout: the network, postcode, city and country typed or entered at checkout, and the store key.
-* Sent when WooCommerce calculates shipping with a real-price method: the enabled networks, the delivery postcode, city and country, the cart weight, and the store key.
-* No customer name, email or full address is sent by the plugin.
+* Connection: the “Connect my store” button opens app.expediemalin.fr with your store address. You then approve, in WooCommerce, a REST API access for Expédie Malin (read and write). Expédie Malin uses it to import your orders, mark them completed with their tracking, and fill in this plugin’s settings and pickup point shipping methods.
+* Pickup point search at checkout: the network, postcode, city and country typed or entered at checkout, and the store key.
+* Real price: the enabled networks, the delivery postcode, city and country, the cart weight, and the store key.
+* The plugin itself sends no customer name, email or full address. Orders imported through the WooCommerce access you approve contain the customer’s shipping details, needed to create the labels.
 
 Provided by Expédie Malin: [Terms of service](https://expediemalin.fr/cgv/), [Privacy policy](https://expediemalin.fr/confidentialite/).
 
@@ -99,6 +96,11 @@ Map backgrounds are loaded by the customer’s browser when the pickup point win
 Provided by the OpenStreetMap Foundation: [Tile usage policy](https://operations.osmfoundation.org/policies/tiles/), [Privacy policy](https://osmfoundation.org/wiki/Privacy_Policy).
 
 == Changelog ==
+
+= 1.3.0 =
+* New name: Expédie Malin for WooCommerce.
+* “Connect my store to Expédie Malin” button: one-click connection, then the pickup points are set up automatically.
+* Settings page with the connection status.
 
 = 1.2.0 =
 * Expédie Malin real price based on the parcel weight, with an adjustment in euros or as a percentage.
@@ -113,5 +115,5 @@ Provided by the OpenStreetMap Foundation: [Tile usage policy](https://operations
 
 == Upgrade Notice ==
 
-= 1.2.0 =
-Real price, tracking for your customers and “Ship with Expédie Malin” button.
+= 1.3.0 =
+New name and one-click connection to Expédie Malin.

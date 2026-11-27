@@ -2,32 +2,31 @@
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Expédie Malin Point Relais 1.2.0\n"
+"Project-Id-Version: Expédie Malin for WooCommerce 1.3.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/expediemalin-point-relais\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-18T14:29:22+00:00\n"
+"POT-Creation-Date: 2026-11-27T19:35:06+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.11.0\n"
 "X-Domain: expediemalin-point-relais\n"
 
 #. Plugin Name of the plugin
 #: expediemalin-point-relais.php
-msgid "Expédie Malin Point Relais"
+msgid "Expédie Malin for WooCommerce"
 msgstr ""
 
 #. Plugin URI of the plugin
-#. Author URI of the plugin
 #: expediemalin-point-relais.php
-msgid "https://expediemalin.fr"
+msgid "https://expediemalin.fr/guide-point-relais/"
 msgstr ""
 
 #. Description of the plugin
 #: expediemalin-point-relais.php
-msgid "Let your customers choose their pickup point at checkout (Mondial Relay, Colissimo, Chronopost, UPS, Colis Privé), at a fixed price or the parcel’s real price. The chosen point arrives ready in Expédie Malin to create the label, and tracking comes back to the order."
+msgid "Ship your WooCommerce orders with Expédie Malin: Mondial Relay, Colissimo, Chronopost, UPS, Colis Privé, DHL and FedEx at negotiated rates. Pickup point choice at checkout, real shipping prices, tracking sent to your customers."
 msgstr ""
 
 #. Author of the plugin
@@ -35,11 +34,16 @@ msgstr ""
 msgid "Expédie Malin"
 msgstr ""
 
-#: expediemalin-point-relais.php:64
-msgid "Expédie Malin Point Relais: WooCommerce must be installed and activated."
+#. Author URI of the plugin
+#: expediemalin-point-relais.php
+msgid "https://expediemalin.fr"
 msgstr ""
 
-#: expediemalin-point-relais.php:103
+#: expediemalin-point-relais.php:61
+msgid "Expédie Malin for WooCommerce: WooCommerce must be installed and activated."
+msgstr ""
+
+#: expediemalin-point-relais.php:102
 msgid "Settings"
 msgstr ""
 
@@ -52,7 +56,7 @@ msgid "The pickup point service is not responding. Please try again in a moment.
 msgstr ""
 
 #: includes/class-em-api.php:54
-msgid "Expédie Malin key refused. Copy your store key again from Expédie Malin, E-commerce orders page, “Point relais” button."
+msgid "Expédie Malin key refused. Copy your store key again from Expédie Malin, E-commerce orders page, “Extension WordPress” button."
 msgstr ""
 
 #: includes/class-em-api.php:57
@@ -205,63 +209,99 @@ msgstr ""
 msgid "Track my parcel"
 msgstr ""
 
-#: includes/class-em-selection.php:31
-msgid "This shipping method is not available."
+#: includes/class-em-rest-settings.php:26
+msgid "Expédie Malin connection and pickup points."
 msgstr ""
 
-#: includes/class-em-selection.php:39
-msgid "Enter a postcode to find pickup points."
-msgstr ""
-
-#: includes/class-em-selection.php:75
-msgid "This pickup point is no longer available. Please search again."
-msgstr ""
-
-#: includes/class-em-selection.php:167
-msgid "The page has expired. Reload it and choose your pickup point again."
-msgstr ""
-
-#: includes/class-em-selection.php:170
-msgid "Session not found. Please reload the page."
-msgstr ""
-
-#: includes/class-em-settings.php:72
-msgid "(coming soon)"
-msgstr ""
-
-#: includes/class-em-settings.php:77
-msgid "Expédie Malin pickup points"
-msgstr ""
-
-#: includes/class-em-settings.php:79
-msgid "Paste your store key, found in Expédie Malin, E-commerce orders page, “Point relais” button of your store. Then add the shipping method in WooCommerce > Settings > Shipping, in each relevant zone, and choose its price: fixed, or Expédie Malin real price based on the parcel weight."
-msgstr ""
-
-#: includes/class-em-settings.php:83
+#: includes/class-em-rest-settings.php:42
+#: includes/class-em-settings.php:126
 msgid "Expédie Malin key"
 msgstr ""
 
-#: includes/class-em-settings.php:92
+#: includes/class-em-rest-settings.php:50
+#: includes/class-em-settings.php:135
 msgid "Networks offered"
 msgstr ""
 
-#: includes/class-em-settings.php:98
-msgid "Each checked network becomes a shipping method to add to your zones."
-msgstr ""
-
-#: includes/class-em-settings.php:101
+#: includes/class-em-rest-settings.php:59
+#: includes/class-em-settings.php:144
 msgid "Packaging weight (g)"
 msgstr ""
 
-#: includes/class-em-settings.php:110
+#: includes/class-em-selection.php:34
+msgid "This shipping method is not available."
+msgstr ""
+
+#: includes/class-em-selection.php:42
+msgid "Enter a postcode to find pickup points."
+msgstr ""
+
+#: includes/class-em-selection.php:81
+msgid "This pickup point is no longer available. Please search again."
+msgstr ""
+
+#: includes/class-em-selection.php:172
+msgid "The page has expired. Reload it and choose your pickup point again."
+msgstr ""
+
+#: includes/class-em-selection.php:177
+msgid "Session not found. Please reload the page."
+msgstr ""
+
+#: includes/class-em-settings.php:90
+msgid "connect your store to ship your orders and offer pickup points at checkout."
+msgstr ""
+
+#: includes/class-em-settings.php:91
+#: includes/class-em-settings.php:177
+msgid "Connect my store to Expédie Malin"
+msgstr ""
+
+#: includes/class-em-settings.php:92
+msgid "Hide this message"
+msgstr ""
+
+#: includes/class-em-settings.php:115
+msgid "(coming soon)"
+msgstr ""
+
+#: includes/class-em-settings.php:120
+msgid "Pickup points at checkout"
+msgstr ""
+
+#: includes/class-em-settings.php:122
+msgid "Filled in automatically when you connect your store. To do it by hand: paste the key shown in Expédie Malin, E-commerce orders page, “Extension WordPress” button of your store, then add the pickup point methods in WooCommerce > Settings > Shipping and choose their price: fixed, or Expédie Malin real price based on the parcel weight."
+msgstr ""
+
+#: includes/class-em-settings.php:141
+msgid "Each checked network becomes a shipping method to add to your zones."
+msgstr ""
+
+#: includes/class-em-settings.php:153
 msgid "Added to the product weight for the real price and each network’s maximum weight. Box and padding, for example 150."
 msgstr ""
 
-#: includes/class-em-settings.php:139
-msgid "Add your Expédie Malin key: without it, your customers cannot choose a pickup point."
+#: includes/class-em-settings.php:169
+msgid "Your Expédie Malin account"
 msgstr ""
 
-#: includes/class-em-settings.php:149
+#: includes/class-em-settings.php:171
+msgid "Store connected to Expédie Malin."
+msgstr ""
+
+#: includes/class-em-settings.php:172
+msgid "Your orders arrive in Expédie Malin, where you create the labels."
+msgstr ""
+
+#: includes/class-em-settings.php:173
+msgid "Open Expédie Malin"
+msgstr ""
+
+#: includes/class-em-settings.php:176
+msgid "Connect your store in one click: your orders arrive in Expédie Malin to ship them with Mondial Relay, Colissimo, Chronopost, UPS, Colis Privé, DHL or FedEx, and the pickup points are set up for your checkout. No account yet? You create it on the way."
+msgstr ""
+
+#: includes/class-em-settings.php:209
 msgid "Key verified: pickup point search works."
 msgstr ""
 

@@ -1,0 +1,345 @@
+# Copyright (C) 2026 Expédie Malin
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Expédie Malin Point Relais 1.2.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/expediemalin-point-relais\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-18T14:29:22+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.11.0\n"
+"X-Domain: expediemalin-point-relais\n"
+
+#. Plugin Name of the plugin
+#: expediemalin-point-relais.php
+msgid "Expédie Malin Point Relais"
+msgstr ""
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: expediemalin-point-relais.php
+msgid "https://expediemalin.fr"
+msgstr ""
+
+#. Description of the plugin
+#: expediemalin-point-relais.php
+msgid "Let your customers choose their pickup point at checkout (Mondial Relay, Colissimo, Chronopost, UPS, Colis Privé), at a fixed price or the parcel’s real price. The chosen point arrives ready in Expédie Malin to create the label, and tracking comes back to the order."
+msgstr ""
+
+#. Author of the plugin
+#: expediemalin-point-relais.php
+msgid "Expédie Malin"
+msgstr ""
+
+#: expediemalin-point-relais.php:64
+msgid "Expédie Malin Point Relais: WooCommerce must be installed and activated."
+msgstr ""
+
+#: expediemalin-point-relais.php:103
+msgid "Settings"
+msgstr ""
+
+#: includes/class-em-api.php:19
+msgid "Pickup point search is not set up on this store yet."
+msgstr ""
+
+#: includes/class-em-api.php:47
+msgid "The pickup point service is not responding. Please try again in a moment."
+msgstr ""
+
+#: includes/class-em-api.php:54
+msgid "Expédie Malin key refused. Copy your store key again from Expédie Malin, E-commerce orders page, “Point relais” button."
+msgstr ""
+
+#: includes/class-em-api.php:57
+msgid "Too many searches in a short time. Please try again in a few minutes."
+msgstr ""
+
+#: includes/class-em-api.php:64
+#: includes/class-em-checkout.php:71
+msgid "The pickup point search failed. Please try again in a moment."
+msgstr ""
+
+#: includes/class-em-checkout.php:72
+msgid "Closed"
+msgstr ""
+
+#: includes/class-em-checkout.php:73
+msgid "Opening hours"
+msgstr ""
+
+#: includes/class-em-checkout.php:74
+msgid "Saving your pickup point…"
+msgstr ""
+
+#: includes/class-em-checkout.php:75
+msgid "Choose this point"
+msgstr ""
+
+#: includes/class-em-checkout.php:76
+msgid "Enter a postcode."
+msgstr ""
+
+#: includes/class-em-checkout.php:77
+msgid "Searching for pickup points…"
+msgstr ""
+
+#: includes/class-em-checkout.php:78
+msgid "No pickup point found near this postcode. Try a nearby postcode."
+msgstr ""
+
+#: includes/class-em-checkout.php:79
+msgid "Postcode"
+msgstr ""
+
+#: includes/class-em-checkout.php:80
+msgid "City"
+msgstr ""
+
+#: includes/class-em-checkout.php:81
+msgid "Search"
+msgstr ""
+
+#: includes/class-em-checkout.php:82
+msgid "Close"
+msgstr ""
+
+#: includes/class-em-checkout.php:83
+#: includes/class-em-checkout.php:128
+msgid "Choose a pickup point"
+msgstr ""
+
+#. translators: %s: pickup network name, e.g. Mondial Relay
+#: includes/class-em-checkout.php:85
+msgid "Choose a %s pickup point"
+msgstr ""
+
+#: includes/class-em-checkout.php:86
+msgid "Choose a pickup point for delivery."
+msgstr ""
+
+#. translators: %s: pickup network name, e.g. Mondial Relay
+#: includes/class-em-checkout.php:88
+msgid "Choose your %s pickup point to complete your order."
+msgstr ""
+
+#: includes/class-em-checkout.php:89
+#: includes/class-em-checkout.php:126
+msgid "Change pickup point"
+msgstr ""
+
+#: includes/class-em-checkout.php:172
+msgid "Choose a pickup point for delivery before placing your order."
+msgstr ""
+
+#: includes/class-em-checkout.php:175
+msgid "The selected pickup point is not in the delivery country. Please choose another pickup point."
+msgstr ""
+
+#: includes/class-em-networks.php:24
+msgid "Mondial Relay pickup point"
+msgstr ""
+
+#: includes/class-em-networks.php:31
+msgid "Colissimo pickup point"
+msgstr ""
+
+#: includes/class-em-networks.php:38
+msgid "Chronopost Chrono Relais"
+msgstr ""
+
+#: includes/class-em-networks.php:45
+msgid "Chronopost Shop2Shop"
+msgstr ""
+
+#: includes/class-em-networks.php:52
+msgid "UPS Access Point"
+msgstr ""
+
+#: includes/class-em-networks.php:59
+msgid "Colis Privé pickup point"
+msgstr ""
+
+#: includes/class-em-order-display.php:64
+msgid "Pickup point chosen by the customer"
+msgstr ""
+
+#: includes/class-em-order-display.php:67
+msgid "Pickup point ID:"
+msgstr ""
+
+#: includes/class-em-order-display.php:70
+msgid "Parcel tracking"
+msgstr ""
+
+#: includes/class-em-order-display.php:73
+msgid "View tracking"
+msgstr ""
+
+#: includes/class-em-order-display.php:78
+msgid "View in Expédie Malin"
+msgstr ""
+
+#: includes/class-em-order-display.php:78
+msgid "Ship with Expédie Malin"
+msgstr ""
+
+#: includes/class-em-order-display.php:94
+#: includes/class-em-order-display.php:109
+#: includes/class-em-order-display.php:137
+msgid "Track your parcel"
+msgstr ""
+
+#: includes/class-em-order-display.php:101
+#: includes/class-em-order-display.php:117
+#: includes/class-em-order-display.php:145
+msgid "Delivery pickup point"
+msgstr ""
+
+#: includes/class-em-order-display.php:112
+#: includes/class-em-order-display.php:140
+msgid "Track my parcel"
+msgstr ""
+
+#: includes/class-em-selection.php:31
+msgid "This shipping method is not available."
+msgstr ""
+
+#: includes/class-em-selection.php:39
+msgid "Enter a postcode to find pickup points."
+msgstr ""
+
+#: includes/class-em-selection.php:75
+msgid "This pickup point is no longer available. Please search again."
+msgstr ""
+
+#: includes/class-em-selection.php:167
+msgid "The page has expired. Reload it and choose your pickup point again."
+msgstr ""
+
+#: includes/class-em-selection.php:170
+msgid "Session not found. Please reload the page."
+msgstr ""
+
+#: includes/class-em-settings.php:72
+msgid "(coming soon)"
+msgstr ""
+
+#: includes/class-em-settings.php:77
+msgid "Expédie Malin pickup points"
+msgstr ""
+
+#: includes/class-em-settings.php:79
+msgid "Paste your store key, found in Expédie Malin, E-commerce orders page, “Point relais” button of your store. Then add the shipping method in WooCommerce > Settings > Shipping, in each relevant zone, and choose its price: fixed, or Expédie Malin real price based on the parcel weight."
+msgstr ""
+
+#: includes/class-em-settings.php:83
+msgid "Expédie Malin key"
+msgstr ""
+
+#: includes/class-em-settings.php:92
+msgid "Networks offered"
+msgstr ""
+
+#: includes/class-em-settings.php:98
+msgid "Each checked network becomes a shipping method to add to your zones."
+msgstr ""
+
+#: includes/class-em-settings.php:101
+msgid "Packaging weight (g)"
+msgstr ""
+
+#: includes/class-em-settings.php:110
+msgid "Added to the product weight for the real price and each network’s maximum weight. Box and padding, for example 150."
+msgstr ""
+
+#: includes/class-em-settings.php:139
+msgid "Add your Expédie Malin key: without it, your customers cannot choose a pickup point."
+msgstr ""
+
+#: includes/class-em-settings.php:149
+msgid "Key verified: pickup point search works."
+msgstr ""
+
+#. translators: %s: nom du réseau
+#: includes/class-em-shipping-method.php:26
+msgid "Your customer chooses their %s pickup point at checkout. The chosen point is sent to Expédie Malin with the order."
+msgstr ""
+
+#: includes/class-em-shipping-method.php:38
+msgid "Name shown to the customer"
+msgstr ""
+
+#: includes/class-em-shipping-method.php:43
+msgid "Price"
+msgstr ""
+
+#: includes/class-em-shipping-method.php:48
+#: includes/class-em-shipping-method.php:55
+msgid "Fixed price"
+msgstr ""
+
+#: includes/class-em-shipping-method.php:49
+msgid "Expédie Malin real price, based on the parcel weight"
+msgstr ""
+
+#: includes/class-em-shipping-method.php:51
+msgid "Real price: your customer pays what the label costs you at Expédie Malin for this parcel, plus the adjustment below."
+msgstr ""
+
+#: includes/class-em-shipping-method.php:58
+msgid "Price paid by your customer. With the real price, it is used as a fallback when the real price is not available (product weight missing, for example)."
+msgstr ""
+
+#: includes/class-em-shipping-method.php:63
+msgid "Real price adjustment"
+msgstr ""
+
+#: includes/class-em-shipping-method.php:68
+msgid "In euros"
+msgstr ""
+
+#: includes/class-em-shipping-method.php:69
+msgid "As a percentage"
+msgstr ""
+
+#: includes/class-em-shipping-method.php:73
+msgid "Adjustment value"
+msgstr ""
+
+#: includes/class-em-shipping-method.php:76
+msgid "Added to the real price: 1 for 1 € more (or 10 for 10% more). A negative number lowers the price."
+msgstr ""
+
+#: includes/class-em-shipping-method.php:81
+msgid "Tax"
+msgstr ""
+
+#: includes/class-em-shipping-method.php:86
+msgid "Taxable"
+msgstr ""
+
+#: includes/class-em-shipping-method.php:87
+msgctxt "Tax status"
+msgid "None"
+msgstr ""
+
+#: includes/class-em-shipping-method.php:91
+msgid "Free from"
+msgstr ""
+
+#: includes/class-em-shipping-method.php:93
+msgid "never"
+msgstr ""
+
+#: includes/class-em-shipping-method.php:94
+msgid "Cart amount from which this shipping becomes free. Leave empty to never offer it."
+msgstr ""
+
+#: includes/class-em-updater.php:140
+msgid "Your customers choose their pickup point at checkout. The chosen point arrives ready in Expédie Malin to create the label."
+msgstr ""

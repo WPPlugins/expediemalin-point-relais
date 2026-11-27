@@ -1,0 +1,55 @@
+/* Fenêtre de choix du point relais Expédie Malin */
+body.em-pr-open { overflow: hidden; }
+.em-pr-overlay {
+	position: fixed; inset: 0; z-index: 100000;
+	background: rgba(0, 0, 0, .55);
+	display: flex; align-items: center; justify-content: center;
+	padding: 16px;
+}
+.em-pr-dialog {
+	background: #fff; color: #1e1e1e;
+	width: 100%; max-width: 960px; max-height: calc(100vh - 32px);
+	border-radius: 8px; box-shadow: 0 10px 40px rgba(0, 0, 0, .3);
+	display: flex; flex-direction: column; overflow: hidden;
+	font-size: 15px; line-height: 1.4;
+}
+.em-pr-head { display: flex; align-items: center; justify-content: space-between; padding: 14px 18px; border-bottom: 1px solid #e5e5e5; }
+.em-pr-head h3 { margin: 0; font-size: 18px; }
+.em-pr-close { background: none; border: 0; font-size: 28px; line-height: 1; cursor: pointer; color: #555; padding: 0 4px; }
+.em-pr-search { display: flex; gap: 8px; padding: 12px 18px; flex-wrap: wrap; }
+.em-pr-search input { flex: 1 1 140px; min-width: 0; padding: 8px 10px; border: 1px solid #c3c3c3; border-radius: 4px; font-size: 15px; }
+.em-pr-search button { flex: 0 0 auto; }
+.em-pr-message { margin: 0 18px 8px; padding: 8px 10px; background: #f0f6fc; border-radius: 4px; }
+.em-pr-message.em-pr-error { background: #fcf0f1; color: #8a1f11; }
+.em-pr-body { display: flex; min-height: 0; flex: 1 1 auto; height: 520px; border-top: 1px solid #e5e5e5; }
+.em-pr-list { list-style: none; margin: 0; padding: 0; width: 42%; overflow-y: auto; border-right: 1px solid #e5e5e5; }
+.em-pr-map { flex: 1 1 auto; min-height: 260px; }
+.em-pr-item { padding: 12px 16px; border-bottom: 1px solid #f0f0f0; cursor: pointer; margin: 0; }
+.em-pr-item:hover, .em-pr-item.em-pr-active { background: #f6f7f7; }
+.em-pr-item.em-pr-active { box-shadow: inset 3px 0 0 #2271b1; }
+.em-pr-name { font-weight: 600; }
+.em-pr-address { color: #555; font-size: 14px; margin: 2px 0 6px; }
+.em-pr-select {
+	background: #2271b1; color: #fff; border: 0; border-radius: 4px;
+	padding: 6px 12px; font-size: 14px; cursor: pointer; margin-top: 6px;
+}
+.em-pr-select:hover { background: #135e96; }
+.em-pr-hours { display: grid; grid-template-columns: auto 1fr; gap: 0 10px; margin: 4px 0 0; font-size: 13px; }
+.em-pr-hours dt { font-weight: 600; }
+.em-pr-hours dd { margin: 0; }
+.em-pr-item details summary { cursor: pointer; font-size: 13px; color: #2271b1; }
+.leaflet-popup-content .em-pr-select { display: block; margin-top: 8px; }
+
+/* Bloc sous le mode de livraison (classique et blocs) */
+.em-pr-classic, .em-pr-blocks { margin: 8px 0 4px; }
+.em-pr-classic .em-pr-selected, .em-pr-blocks .em-pr-selected { margin-bottom: 6px; font-size: .95em; }
+.em-pr-required { margin: 0 0 6px; font-size: .95em; }
+.em-pr-blocks .em-pr-choose { padding: 8px 14px; }
+
+@media (max-width: 700px) {
+	.em-pr-overlay { padding: 0; }
+	.em-pr-dialog { max-height: 100vh; height: 100vh; border-radius: 0; }
+	.em-pr-body { flex-direction: column-reverse; height: auto; }
+	.em-pr-map { flex: 0 0 220px; min-height: 220px; }
+	.em-pr-list { width: 100%; border-right: 0; flex: 1 1 auto; }
+}
